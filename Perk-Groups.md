@@ -1,7 +1,7 @@
 # Submodding
 
-Existing Perk Groups can be modified by using the `::DynamicPerks.PerkGroups.findById( _perkGroupId )` function.
-This is best queued in the `QueueBucket.AfterHooks` to make sure that the Perk Groups were already instantiated by the other mod.
+- Existing Perk Groups can be modified by using the `::DynamicPerks.PerkGroups.findById( _perkGroupId )` function.
+- This is best queued in the `QueueBucket.AfterHooks` to make sure that the Perk Groups were already instantiated by the other mod.
 
 ## Example
 
